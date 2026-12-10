@@ -178,4 +178,4 @@ Production Functional Testing: Completed
 Cloud Persistence Verification: Completed
 Documentation: Completed
 Walkthrough Video: Completed
-Google Drive Submission: Pending final upload
+Google Drive Submission: Completed
